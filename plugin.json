@@ -1,0 +1,16 @@
+{
+  "name": "release-checklist",
+  "displayName": "CAIO Release Gate",
+  "version": "2.0.0",
+  "description": "Sas Qualité CAIO (Standard RNCP 7) — Application MCP interactive (ui://) et auditeur déterministe hors ligne (0 crédit) pour valider la mise en production.",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Ouvre le tableau CAIO Release Gate dans le panneau latéral",
+    "Affiche la liste de contrôle de publication directement dans le chat",
+    "Audite le dépôt local courant avec audit_local_repo (0 crédit)"
+  ],
+  "author": {
+    "name": "Antigravity"
+  }
+}
